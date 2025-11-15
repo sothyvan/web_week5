@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <h1>To-Do Dashboard</h1>
+    </nav>
+    <aside>
+        <div class="sidebar-content">
+            <h2>Categories</h2>
+            <ul>
+                <li>All Tasks</li>
+                <li>Work</li>
+                <li>Personal</li>
+                <li>Shopping</li>
+                <li>Completed</li>
+            </ul>
+        </div>
+    </aside>
+    <main>
+        <div class="dashboard-grid">
+            <div class="stats-card">
+                <h3>Tasks Summary</h3>
+                <div class="stat">
+                    <span class="stat-number">12</span>
+                    <span class="stat-label">Total Tasks</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">8</span>
+                    <span class="stat-label">Pending</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">4</span>
+                    <span class="stat-label">Completed</span>
+                </div>
+            </div>
+            
+            <div class="tasks-card">
+                <h3>Today's Tasks</h3>
+                <div class="task-list">
+                    <div class="task-item">
+                        <input type="checkbox" id="task1">
+                        <label for="task1">Complete project proposal</label>
+                        <span class="task-category work">Work</span>
+                    </div>
+                    <div class="task-item">
+                        <input type="checkbox" id="task2">
+                        <label for="task2">Buy groceries</label>
+                        <span class="task-category shopping">Shopping</span>
+                    </div>
+                    <div class="task-item">
+                        <input type="checkbox" id="task3" checked>
+                        <label for="task3">Morning workout</label>
+                        <span class="task-category personal">Personal</span>
+                    </div>
+                    <div class="task-item">
+                        <input type="checkbox" id="task4">
+                        <label for="task4">Call dentist</label>
+                        <span class="task-category personal">Personal</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="upcoming-card">
+                <h3>Upcoming Tasks</h3>
+                <div class="task-list">
+                    <div class="task-item">
+                        <input type="checkbox" id="task5">
+                        <label for="task5">Team meeting</label>
+                        <span class="task-date">Tomorrow</span>
+                    </div>
+                    <div class="task-item">
+                        <input type="checkbox" id="task6">
+                        <label for="task6">Submit report</label>
+                        <span class="task-date">In 2 days</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="progress-card">
+                <h3>Weekly Progress</h3>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 65%"></div>
+                </div>
+                <p>65% completed this week</p>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>To-Do List Dashboard</p>
+    </footer>
+</body>
+</html>
